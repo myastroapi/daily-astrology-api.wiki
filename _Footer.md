@@ -1,0 +1,1 @@
+[Daily Astrology Prediction](http://www.myastro.online/daily)
